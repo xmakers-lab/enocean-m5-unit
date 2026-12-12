@@ -45,9 +45,9 @@ Groveポートに接続するだけで利用できます。
 
 | 機種 | RX / TX | 動作確認 |
 |---|---|---|
-| M5Stack Basic | GPIO16 / GPIO17 | 未確認 |
-| M5Stack Core2 | GPIO13 / GPIO14 | 未確認 |
-| M5Stack CoreS3 / CoreS3 SE | GPIO18 / GPIO17 | 未確認 |
+| M5Stack Basic | GPIO16 / GPIO17 | ○ |
+| M5Stack Core2 | GPIO13 / GPIO14 | ○ |
+| M5Stack CoreS3 / CoreS3 SE | GPIO18 / GPIO17 | ○ |
 
 ---
 
