@@ -31,6 +31,24 @@ TCM410Jを搭載したEnOceanユニットで、M5Stackに直接接続して使�
 
 Groveポートに接続するだけで利用できます。
 
+サンプルコード（`examples/receive_basic`）は、以下の機種で同一ソースのまま動作します（Grove Port Aを使用）。
+
+| 機種 | RX(黄) / TX(白) | 動作確認 |
+|---|---|---|
+| M5Stack Basic | GPIO22 / GPIO21 | ○ |
+| M5Stack Core2 | GPIO33 / GPIO32 | ○ |
+| M5Stack CoreS3 / CoreS3 SE | GPIO1 / GPIO2 | ○ |
+
+### M-Bus接続版（M5Stack用EnOceanモジュール）
+
+本体底面に重ねるタイプのモジュールは、`examples/receive_basic_mbus` を使用します（M-Bus 15番・16番ピンを使用）。
+
+| 機種 | RX / TX | 動作確認 |
+|---|---|---|
+| M5Stack Basic | GPIO16 / GPIO17 | 未確認 |
+| M5Stack Core2 | GPIO13 / GPIO14 | 未確認 |
+| M5Stack CoreS3 / CoreS3 SE | GPIO18 / GPIO17 | 未確認 |
+
 ---
 
 ## 想定用途
